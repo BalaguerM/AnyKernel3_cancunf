@@ -5,7 +5,7 @@
 ### AnyKernel setup
 # global properties
 properties() { '
-kernel.string=DragonHeart for Motorola moto G54 5G by cyberknight777 @ xda-developers
+kernel.string=DragonHeartRE for Motorola moto G54 5G by BalaguerM
 do.devicecheck=1
 do.modules=0
 do.systemless=0
